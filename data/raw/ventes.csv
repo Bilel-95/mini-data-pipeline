@@ -1,0 +1,101 @@
+date,categorie,produit,montant,quantite
+2024-01-01,Maison,Lampe,62.28,2
+2024-01-01,Alimentaire,Chocolat,3.4,1
+2024-01-01,Electronique,Clé USB,12.28,3
+2024-01-01,Vetements,Veste,164.34,2
+2024-01-02,Sport,Vélo,422.62,6
+2024-01-02,Alimentaire,Chocolat,3.31,3
+2024-01-03,Sport,Raquette,41.17,4
+2024-01-03,Sport,Vélo,911.62,1
+2024-01-04,Electronique,Casque,145.35,5
+2024-01-04,Alimentaire,Pâtes,2.26,8
+2024-01-04,Electronique,Tablette,454.92,4
+2024-01-04,Maison,Plante,11.36,7
+2024-01-04,Maison,Coussin,27.17,4
+2024-01-05,Vetements,Chaussures,117.96,4
+2024-01-06,Maison,Bougie,9.62,8
+2024-01-06,Maison,Plante,33.12,3
+2024-01-07,Electronique,Téléphone,812.01,2
+2024-01-07,Maison,Tapis,123.16,1
+2024-01-07,Alimentaire,Pain,2.06,1
+2024-01-08,Electronique,Clé USB,25.07,7
+2024-01-08,Alimentaire,Café,5.41,8
+2024-01-08,Alimentaire,Fromage,8.35,5
+2024-01-08,Alimentaire,Vin,16.03,6
+2024-01-09,Vetements,Chaussures,57.22,7
+2024-01-09,Electronique,Tablette,715.44,2
+2024-01-09,Electronique,Tablette,692.44,7
+2024-01-09,Electronique,Casque,251.04,6
+2024-01-09,Electronique,Casque,147.79,2
+2024-01-09,Maison,Bougie,13.7,6
+2024-01-10,Vetements,Veste,113.03,6
+2024-01-10,Electronique,Enceinte,78.52,7
+2024-01-10,Electronique,Laptop,995.02,8
+2024-01-10,Sport,Vélo,898.54,3
+2024-01-10,Electronique,Clé USB,27.66,6
+2024-01-10,Vetements,T-shirt,36.0,8
+2024-01-11,Sport,Vélo,721.38,7
+2024-01-11,Alimentaire,Pâtes,2.7,4
+2024-01-12,Vetements,T-shirt,24.17,1
+2024-01-12,Sport,Vélo,545.21,8
+2024-01-12,Vetements,Pull,51.46,6
+2024-01-12,Maison,Bougie,10.36,4
+2024-01-13,Sport,Vélo,668.11,3
+2024-01-13,Electronique,Clé USB,12.17,8
+2024-01-13,Alimentaire,Café,14.97,2
+2024-01-13,Alimentaire,Vin,16.31,3
+2024-01-14,Vetements,Veste,126.98,3
+2024-01-14,Alimentaire,Fromage,12.64,1
+2024-01-15,Vetements,Veste,95.23,2
+2024-01-16,Vetements,Jean,75.53,3
+2024-01-16,Electronique,Laptop,758.17,1
+2024-01-16,Electronique,Téléphone,354.97,5
+2024-01-16,Maison,Cadre,20.77,6
+2024-01-17,Vetements,Pull,50.86,4
+2024-01-17,Sport,Tapis yoga,44.86,7
+2024-01-17,Electronique,Montre connectée,236.65,1
+2024-01-17,Maison,Coussin,29.35,5
+2024-01-17,Electronique,Laptop,1360.95,8
+2024-01-18,Sport,Haltères,110.04,5
+2024-01-18,Electronique,Tablette,369.77,8
+2024-01-19,Electronique,Montre connectée,365.32,5
+2024-01-19,Electronique,Tablette,791.01,7
+2024-01-19,Vetements,Jean,119.64,1
+2024-01-20,Alimentaire,Fromage,15.44,5
+2024-01-20,Electronique,Clé USB,21.71,4
+2024-01-21,Vetements,Jean,112.25,7
+2024-01-22,Vetements,Pull,40.12,6
+2024-01-22,Maison,Tapis,118.86,2
+2024-01-22,Maison,Tapis,41.34,7
+2024-01-23,Electronique,Téléphone,676.47,3
+2024-01-23,Vetements,Veste,191.13,7
+2024-01-24,Sport,Haltères,140.86,6
+2024-01-24,Sport,Vélo,513.91,1
+2024-01-24,Vetements,Robe,145.19,5
+2024-01-24,Sport,Chaussures running,59.03,3
+2024-01-24,Maison,Lampe,63.57,1
+2024-01-25,Vetements,Jean,45.66,6
+2024-01-26,Electronique,Téléphone,580.34,2
+2024-01-26,Vetements,Robe,124.19,2
+2024-01-26,Sport,Haltères,52.65,4
+2024-01-26,Maison,Bougie,24.36,4
+2024-01-27,Vetements,Chaussures,103.92,2
+2024-01-27,Maison,Bougie,7.53,8
+2024-01-27,Sport,Ballon,19.07,2
+2024-01-27,Maison,Tapis,81.9,5
+2024-01-27,Maison,Lampe,115.4,2
+2024-01-27,Sport,Ballon,25.7,8
+2024-01-27,Maison,Bougie,9.64,2
+2024-01-27,Maison,Tapis,39.15,5
+2024-01-27,Alimentaire,Huile olive,17.26,5
+2024-01-27,Sport,Raquette,99.77,7
+2024-01-28,Vetements,Chaussures,126.89,8
+2024-01-28,Alimentaire,Pain,1.21,8
+2024-01-29,Maison,Coussin,18.45,3
+2024-01-29,Alimentaire,Chocolat,6.92,5
+2024-01-29,Sport,Chaussures running,141.53,2
+2024-01-29,Electronique,Enceinte,152.08,2
+2024-01-30,Vetements,T-shirt,31.61,4
+2024-01-30,Maison,Coussin,20.35,5
+2024-01-30,Sport,Chaussures running,167.36,5
+2024-01-30,Alimentaire,Fromage,17.86,1
